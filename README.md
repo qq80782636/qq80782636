@@ -8,9 +8,9 @@
 
 ## 两个项目，一套方案
 
-### 1️⃣ [nbt-carplay-headunit-cn](https://github.com/qq80782636/nbt-carplay-headunit-cn) — 车机端（中文增强版）
+### 1️⃣ [nbt-carplay-headunit-cn](https://github.com/qq80782636/nbt-carplay-headunit-cn) — 车机端：有线CarPlay中文增强版
 
-刷进车机的CarPlay核心，在国外原版基础上为中文用户深度定制：
+刷进车机的CarPlay核心（iPhone插线即用，配下面的无线桥即变无线），在国外原版基础上为中文用户深度定制：
 
 - **液晶仪表中文导航**——路名终于不是乱码，转弯提示看得懂
 - **全中文界面**——菜单、音量弹窗、设置页全部汉化
@@ -18,7 +18,7 @@
 - **顽疾修复**——倒车花屏、音乐爆音、切歌音量突变，逐项实车验证修复
 - 一键安装器+小白图文教程，装过原版的三分钟升级
 
-### 2️⃣ [nbt-carplay-wireless-bridge](https://github.com/qq80782636/nbt-carplay-wireless-bridge) — 无线桥（摆脱数据线）
+### 2️⃣ [nbt-carplay-wireless-bridge](https://github.com/qq80782636/nbt-carplay-wireless-bridge) — 无线桥：把有线变无线（摆脱数据线）
 
 **上车即连，手机都不用掏。**
 
