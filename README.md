@@ -27,7 +27,7 @@ The CarPlay core flashed into the head unit (plug in your iPhone and go; pair it
 The board powers up the instant you unlock the car; by the time you sit down and press START, CarPlay is already waiting on the screen. No cable, no manual tapping — exactly like factory wireless CarPlay.
 
 - A small dev board (Radxa ZERO 3W) + TF card, flash the image and go; hides invisibly in the armrest or behind the head unit
-- **Cold boot ready in ~11 seconds — faster than the head unit itself**; full audio quality with zero added latency
+- **Cold boot ready in ~10 seconds — faster than the head unit itself**; full audio quality with zero added latency
 - Bilingual tutorials, one-click writer tool for Windows 7–11
 
 ## Car-verified
