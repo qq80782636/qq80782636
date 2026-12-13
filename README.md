@@ -1,41 +1,43 @@
-# 宝马NBT 无线CarPlay 全套开源方案
+[![中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3%20%E4%B8%AD%E6%96%87%E7%89%88-%E7%82%B9%E8%BF%99%E9%87%8C-red?style=for-the-badge)](README_CN.md) [![English](https://img.shields.io/badge/EN-English-blue?style=for-the-badge)](README.md)
 
-**给2013-2016年的老宝马，带来不输新款车的CarPlay体验。**
+# BMW NBT Wireless CarPlay — Complete Open-Source Solution
 
-钥匙解锁，车机悄然准备就绪；坐进车里按下启动键，导航、音乐、电话已经在屏幕上等你。iPhone上车即连，中控旋钮、方向盘按键、液晶仪表全部联动——就像这台车出厂就该有的样子。
+**Bring modern-car CarPlay experience to 2013–2016 BMWs.**
 
-适用：宝马F底盘原厂NBT主机（5系F18、3系F30、X5 F15等，2013-2016）。全程中文教程，实车验证。
+Unlock with the key fob and the head unit quietly gets ready; sit down, press START, and navigation, music and phone are already waiting on the screen. Your iPhone connects the moment you get in — console knob, steering-wheel buttons and the instrument cluster all in sync, just like the car should have shipped from the factory.
 
-## 两个项目，一套方案
+For: BMW F-chassis original NBT head units (5-series F18, 3-series F30, X5 F15, etc., 2013–2016). Car-verified, with full tutorials in Chinese and English.
 
-### 1️⃣ [nbt-carplay-headunit-cn](https://github.com/qq80782636/nbt-carplay-headunit-cn) — 车机端：有线CarPlay中文增强版
+## Two projects, one solution
 
-刷进车机的CarPlay核心（iPhone插线即用，配下面的无线桥即变无线），在国外原版基础上为中文用户深度定制：
+### 1️⃣ [nbt-carplay-headunit-cn](https://github.com/qq80782636/nbt-carplay-headunit-cn) — Head unit: wired CarPlay, enhanced
 
-- **液晶仪表中文导航**——路名终于不是乱码，转弯提示看得懂
-- **全中文界面**——菜单、音量弹窗、设置页全部汉化
-- **按键定制**——长按进主屏、语音键秒醒Siri、电话键直达最近通话
-- **顽疾修复**——倒车花屏、音乐爆音、切歌音量突变，逐项实车验证修复
-- 一键安装器+小白图文教程，装过原版的三分钟升级
+The CarPlay core flashed into the head unit (plug in your iPhone and go; pair it with the wireless bridge below to go wireless), deeply customized on top of the upstream project:
 
-### 2️⃣ [nbt-carplay-wireless-bridge](https://github.com/qq80782636/nbt-carplay-wireless-bridge) — 无线桥：把有线变无线（摆脱数据线）
+- **Chinese navigation on the instrument cluster** — road names finally readable, no more garbled text
+- **Fully localized UI** — menus, volume popups, settings pages all translated
+- **Custom key mapping** — long-press for home screen, voice button wakes Siri instantly, phone button jumps to recent calls
+- **Stubborn bugs fixed** — reverse-camera crashes, audio crackle, volume jumps, each verified on a real car
+- One-click installer + beginner-friendly tutorials; three-minute upgrade if you've flashed upstream before
 
-**上车即连，手机都不用掏。**
+### 2️⃣ [nbt-carplay-wireless-bridge](https://github.com/qq80782636/nbt-carplay-wireless-bridge) — Wireless bridge: cut the cable
 
-钥匙按解锁的瞬间板子就通电启动，你拉开车门坐进去、按下启动键——CarPlay已经停在屏幕上等你。没有数据线，不用手动点连接，体验和原厂无线CarPlay一模一样。
+**Connected before you even pull your phone out.**
 
-- 一块小开发板+TF卡，刷入镜像即用，藏在扶手箱或主机后面完全无感
-- 冷启动约35秒就位，短暂熄火回来约20秒重连
-- 中英文教程
+The board powers up the instant you unlock the car; by the time you sit down and press START, CarPlay is already waiting on the screen. No cable, no manual tapping — exactly like factory wireless CarPlay.
 
-## 实车验证
+- A small dev board (Radxa ZERO 3W) + TF card, flash the image and go; hides invisibly in the armrest or behind the head unit
+- **Cold boot ready in ~11 seconds — faster than the head unit itself**; full audio quality with zero added latency
+- Bilingual tutorials, one-click writer tool for Windows 7–11
 
-2026年12月起在2017款宝马5系（F18）上每日自用：每个按键映射、每项修复都在真实用车场景反复验证过，不是纸上谈兵。
+## Car-verified
 
-## 致谢
+Daily-driven on a 2017 BMW 5-series (F18) since December 2026: every key mapping and every fix verified repeatedly in real-world use — no paper engineering.
 
-站在巨人肩膀上：[valinet](https://github.com/valinet/nbt-android-auto) 完成了原版项目的几乎所有核心工作，[JayJay3071](https://github.com/JayJay3071/nbt-android-auto) 做了整合与安装器。本项目是中文增强分支。
+## Credits
+
+Standing on giants' shoulders: [valinet](https://github.com/valinet/nbt-android-auto) did virtually all core work of the original project, and [JayJay3071](https://github.com/JayJay3071/nbt-android-auto) built the integration and installer. This project is the enhanced fork.
 
 ---
 
-**觉得好用就点个 Star，分享给身边开老款宝马的朋友。**
+**If it helps, drop a Star and share it with friends driving older BMWs. Tips welcome: [ko-fi.com/80782636](https://ko-fi.com/80782636)**
